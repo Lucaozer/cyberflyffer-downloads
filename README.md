@@ -18,7 +18,7 @@
 4. **Espere o jogo baixar** (cerca de 1 GB). Se a internet cair, ele continua de onde parou.
 5. Clique em **Criar conta**, embaixo do botão JOGAR, e depois em **JOGAR**.
 
-O launcher se atualiza sozinho. As novidades de cada versão ficam em [Releases](https://github.com/Lucaozer/cyberflyffer-downloads/releases).
+O jogo se atualiza sozinho. Quando sair um launcher novo, ele avisa na janela. As novidades de cada versão ficam em [Releases](https://github.com/Lucaozer/cyberflyffer-downloads/releases).
 
 ## Precisa de
 
@@ -30,6 +30,9 @@ O launcher se atualiza sozinho. As novidades de cada versão ficam em [Releases]
 **O Windows avisou que não conhece o programa. É normal?**
 Sim, porque o launcher é novo e não tem assinatura paga. Baixe só por esta página e, se quiser continuar, clique em "Mais informações" e "Executar assim mesmo".
 
+**O antivírus bloqueou. E agora?**
+Não desligue o antivírus. O launcher ainda não tem assinatura digital, e alguns antivírus desconfiam de programas novos que baixam muitos arquivos. Confira se o SHA-256 do seu `CyberFlyffer.exe` é o mesmo que aparece em [Releases](https://github.com/Lucaozer/cyberflyffer-downloads/releases) e mande um print do aviso para quem te convidou.
+
 **Como jogo em tela cheia?**
 No launcher, clique em "Abrir em: janela (trocar)" antes do JOGAR.
 
@@ -37,7 +40,7 @@ No launcher, clique em "Abrir em: janela (trocar)" antes do JOGAR.
 O servidor abre em horários de teste. O launcher tenta de novo sozinho.
 
 **O jogo está com defeito.**
-Feche o jogo e clique em "Conferir arquivos" no launcher. Se continuar, mande o arquivo `launcher.log` para quem te convidou.
+Feche o jogo e clique em "Conferir arquivos" no launcher. Se continuar, ou se algo fechar sozinho, clique em "Registro de erros" e mande o arquivo `launcher.log` para quem te convidou. Ele não guarda senha nem código de convite.
 
 **Que senha eu uso?**
 Uma só daqui, que você não use em nenhum outro lugar.
