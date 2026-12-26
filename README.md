@@ -30,6 +30,9 @@ O launcher se atualiza sozinho. As novidades de cada versão ficam em [Releases]
 **O Windows avisou que não conhece o programa. É normal?**
 Sim, porque o launcher é novo e não tem assinatura paga. Baixe só por esta página e, se quiser continuar, clique em "Mais informações" e "Executar assim mesmo".
 
+**Como jogo em tela cheia?**
+No launcher, clique em "Abrir em: janela (trocar)" antes do JOGAR.
+
 **O launcher diz "Servidor fechado".**
 O servidor abre em horários de teste. O launcher tenta de novo sozinho.
 
